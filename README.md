@@ -163,12 +163,35 @@ The required dataset and trained model files are not included.
 - Improve the user interface.
 - Perform independent model validation.
 
-## Disclaimer
 
-This project is an academic research prototype.
-Fingerprint-based blood group prediction is not a clinically
-validated diagnostic method. This application must not be
-used for medical decisions or blood transfusions.
+## Project Limitations
+
+- This project is an experimental academic prototype.
+- The original implementation uses legacy versions of
+  Python, TensorFlow, Keras and Django.
+- Compatibility with modern Python versions has not
+  been verified.
+- Datasets, processed biometric data and trained model
+  files are excluded for privacy reasons.
+- The repository is intended for source-code review
+  and academic demonstration and is not independently
+  runnable in its current state.
+- The reported accuracy of approximately 97% is a
+  historical experimental result that has not been
+  independently validated and may be affected by
+  data leakage.
+- Authentication and image handling require further
+  improvements before production deployment.
+
+## Medical Disclaimer
+
+This project is intended solely for educational and
+research purposes. Fingerprint-based blood group
+prediction is not a clinically validated method of
+blood typing.
+
+The predicted results must not be used for medical
+diagnosis, blood transfusion or clinical decisions.
 
 ## Author
 
